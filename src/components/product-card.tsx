@@ -26,7 +26,7 @@ export function ProductCard({ product }: ProductCardProps) {
 
   return (
     <Link to={`/productos/${product.id}`} className="block h-full">
-      <Card className="group overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1 h-full flex flex-col gap-3 py-3">
+      <Card className="group overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1 h-full min-w-0 flex flex-col gap-3 py-3">
         {/* Product Image */}
         {product.image ? (
           <div className="relative aspect-[4/3] sm:aspect-square overflow-hidden bg-muted shrink-0">
@@ -41,7 +41,7 @@ export function ProductCard({ product }: ProductCardProps) {
           </div>
         ) : null}
         
-        <CardContent className="p-3 flex flex-col flex-grow">
+        <CardContent className="p-3 flex flex-col flex-grow min-w-0">
           {!product.image && (
             <div className="flex items-center justify-between gap-2 mb-2 text-xs">
               <Badge className="px-2 py-1">{product.marca}</Badge>
